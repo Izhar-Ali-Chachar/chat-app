@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+websockets
+python-dotenv
+alembic
+pydantic
+sqlmodel
+aiosqlite
+jinja2
+psycopg2-binary
+argon2_cffi
